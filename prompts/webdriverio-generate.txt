@@ -1,0 +1,11 @@
+Create a WebdriverIO spec for this user story.
+
+Requirements:
+- Use async/await.
+- Use a page object pattern.
+- Use stable selectors.
+- Use clear waits and assertions.
+- Avoid masking real bugs with retries.
+
+User story:
+As a shopper, I can apply promo code SAVE20 at checkout. The total should change from $100.00 to $80.00 and I should be able to continue to payment.

@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Checkout Promo Demo</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <section class="checkout" aria-labelledby="checkout-title">
+        <div>
+          <p class="eyebrow">QA training demo</p>
+          <h1 id="checkout-title">Checkout</h1>
+          <p class="lede">Apply promo code <strong>SAVE20</strong> and continue to payment.</p>
+        </div>
+
+        <section class="cart" aria-label="Cart summary">
+          <div class="item-row">
+            <div>
+              <h2>Wireless Headphones</h2>
+              <p>Noise cancellation, black</p>
+            </div>
+            <strong data-testid="subtotal">$100.00</strong>
+          </div>
+
+          <label for="promo-code">Promo code</label>
+          <div class="promo-row">
+            <input id="promo-code" data-testid="promo-code-input" autocomplete="off" />
+            <button type="button" data-testid="apply-promo-button">Apply</button>
+          </div>
+          <p class="message" data-testid="promo-message" role="status"></p>
+
+          <dl class="totals">
+            <div>
+              <dt>Subtotal</dt>
+              <dd>$100.00</dd>
+            </div>
+            <div>
+              <dt>Discount</dt>
+              <dd data-testid="discount">$0.00</dd>
+            </div>
+            <div class="grand-total">
+              <dt>Total</dt>
+              <dd data-testid="total">$100.00</dd>
+            </div>
+          </dl>
+
+          <button type="button" class="primary" data-testid="continue-payment-button">
+            Continue to payment
+          </button>
+        </section>
+      </section>
+
+      <section class="payment" data-testid="payment-step" aria-label="Payment step">
+        <h2>Payment</h2>
+        <p data-testid="payment-status">Payment step is ready.</p>
+      </section>
+    </main>
+
+    <script src="./script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,21 @@
+Turn this Slack bug thread into a Jira-ready bug report.
+
+Return:
+- summary
+- observed behavior
+- expected behavior
+- reproduction steps
+- environment
+- severity
+- priority
+- confidence
+- rationale
+- missing information
+- duplicate search terms
+- suggested regression test
+
+Rules:
+- Separate facts from assumptions.
+- Do not invent missing details.
+- Use the severity and priority rubric.
+- Recommend human approval before Jira creation.

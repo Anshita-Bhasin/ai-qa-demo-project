@@ -1,0 +1,13 @@
+Review this Playwright test for:
+
+- flakiness
+- weak selectors
+- missing assertions
+- hard waits
+- poor test data handling
+- maintainability
+
+Return:
+1. high-risk issues
+2. recommended fixes
+3. improved version of the test

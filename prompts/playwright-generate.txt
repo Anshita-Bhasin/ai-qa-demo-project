@@ -1,0 +1,12 @@
+Create a Playwright test for this user story.
+
+Requirements:
+- Use stable locators.
+- Prefer test IDs or accessible role/text locators.
+- Include meaningful assertions.
+- Avoid hard waits.
+- Include both desktop and mobile considerations.
+- List assumptions before the code.
+
+User story:
+As a shopper, I can apply promo code SAVE20 at checkout. The total should change from $100.00 to $80.00 and I should be able to continue to payment.
